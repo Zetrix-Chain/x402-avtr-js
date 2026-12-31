@@ -1,0 +1,45 @@
+{
+  "name": "x402-avtr-server",
+  "version": "0.1.0",
+  "description": "x402 server middleware for Express on AvatarChain — protect routes with HTTP 402 payment",
+  "author": "MyEG Services Berhad",
+  "license": "MIT",
+  "homepage": "https://github.com/Zetrix-Chain/x402-avtr-js",
+  "bugs": {
+    "url": "https://github.com/Zetrix-Chain/x402-avtr-js/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Zetrix-Chain/x402-avtr-js.git",
+    "directory": "packages/server"
+  },
+  "engines": { "node": ">=18" },
+  "keywords": ["x402", "avatar", "avatarchain", "avtr", "payment", "express", "middleware"],
+  "files": ["dist", "README.md"],
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage"
+  },
+  "dependencies": {
+    "protobufjs": "^6.8.8",
+    "avatarlabs-sdk-nodejs": "1.0.0"
+  },
+  "peerDependencies": {
+    "express": "^4 || ^5"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.0",
+    "@types/node": "^20.0.0",
+    "@types/supertest": "^6.0.0",
+    "@vitest/coverage-v8": "^1.6.0",
+    "express": "^4.18.0",
+    "supertest": "^6.3.0",
+    "typescript": "^5.0.0",
+    "vitest": "^1.6.0",
+    "x402-avtr-client": "workspace:*"
+  }
+}

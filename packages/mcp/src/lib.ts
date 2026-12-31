@@ -1,0 +1,9 @@
+/**
+ * Library entry point for x402-avtr-mcp.
+ * Exports createMcpTools and its types for programmatic use.
+ * The CLI binary (MCP server) is at dist/index.js via the "bin" field.
+ */
+
+export { createMcpTools, isAvatarAddress } from './mcp-tools'
+export { resolveHsmBaseUrl, DEFAULT_HSM_BASE_URLS } from './hsm-signer'
+export type { McpToolConfig, HsmSignerConfig, FetchInput, FetchResult, WalletInfo, CapabilityResult } from './mcp-tools'
